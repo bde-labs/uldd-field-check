@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MESSAGE>
+  <FNMCondominiumProjectManagerProjectIdentifier>0123</FNMCondominiumProjectManagerProjectIdentifier>
+  <FNMCondominiumProjectManagerCertificationIdentifier>12345678901</FNMCondominiumProjectManagerCertificationIdentifier>
+  <FNMCondominiumProjectManagerPhaseIdentifier>4a</FNMCondominiumProjectManagerPhaseIdentifier>
+  <MICertificateIdentifier>01234</MICertificateIdentifier>
+  <MICertificateIdentifier>ABCDEFGHIJK</MICertificateIdentifier>
+  <ProjectClassificationIdentifier>Q</ProjectClassificationIdentifier>
+  <ProjectClassificationIdentifier>X</ProjectClassificationIdentifier>
+  <INDIVIDUAL>
+    <ContactPointEmailValue>no-at-sign.example.test</ContactPointEmailValue>
+    <ContactPointEmailValue>a@b@example</ContactPointEmailValue>
+    <ContactPointEmailValue>one@example</ContactPointEmailValue>
+    <ContactPointEmailValue>two@example</ContactPointEmailValue>
+    <ContactPointTelephoneValue>555-0100</ContactPointTelephoneValue>
+    <ContactPointTelephoneValue>55501001234</ContactPointTelephoneValue>
+    <ContactPointRoleType>Cell</ContactPointRoleType>
+    <ContactPointPreferenceIndicator>yes</ContactPointPreferenceIndicator>
+  </INDIVIDUAL>
+</MESSAGE>
