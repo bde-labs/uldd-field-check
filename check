@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+expect() {
+  want=$1
+  shift
+  python3 -B -m uldd_field_check.cli "$@" >/dev/null 2>&1
+  code=$?
+  [ "$code" -eq "$want" ] || { echo "expected exit $want for: $*, got $code"; fail=1; }
+}
+expect 0 --gse fannie samples/clean_fannie.xml
+expect 0 --gse freddie samples/clean_freddie.xml
+expect 1 --gse fannie samples/bad_fannie.xml
+expect 0 samples/phone_short.xml
+expect 1 --gse freddie --delivery-date 2027-11-07 samples/cost_5.xml
+expect 0 --gse freddie --delivery-date 2027-11-08 samples/cost_5.xml
+expect 1 --gse freddie --delivery-date 2027-11-08 samples/cost_13.xml
+expect 2 --gse freddie samples/cost_13.xml
+expect 2 samples/not_well_formed.xml
+expect 2 samples/with_doctype.xml
+expect 2 samples/missing.xml
+expect 2 --bogus
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fail=1; fi
+exit $fail

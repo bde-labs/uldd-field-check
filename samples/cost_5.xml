@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MESSAGE>
+  <CLOSING_COST>
+    <ClosingCostFundsType>GiftOfCash</ClosingCostFundsType>
+    <ClosingCostSourceType>Relative</ClosingCostSourceType>
+    <ClosingCostContributionAmount>100</ClosingCostContributionAmount>
+  </CLOSING_COST>
+  <CLOSING_COST>
+    <ClosingCostFundsType>GiftOfCash</ClosingCostFundsType>
+    <ClosingCostSourceType>Relative</ClosingCostSourceType>
+    <ClosingCostContributionAmount>100</ClosingCostContributionAmount>
+  </CLOSING_COST>
+  <CLOSING_COST>
+    <ClosingCostFundsType>GiftOfCash</ClosingCostFundsType>
+    <ClosingCostSourceType>Relative</ClosingCostSourceType>
+    <ClosingCostContributionAmount>100</ClosingCostContributionAmount>
+  </CLOSING_COST>
+  <CLOSING_COST>
+    <ClosingCostFundsType>GiftOfCash</ClosingCostFundsType>
+    <ClosingCostSourceType>Relative</ClosingCostSourceType>
+    <ClosingCostContributionAmount>100</ClosingCostContributionAmount>
+  </CLOSING_COST>
+  <CLOSING_COST>
+    <ClosingCostFundsType>GiftOfCash</ClosingCostFundsType>
+    <ClosingCostSourceType>Relative</ClosingCostSourceType>
+    <ClosingCostContributionAmount>100</ClosingCostContributionAmount>
+  </CLOSING_COST>
+  <DOWN_PAYMENT/>
+</MESSAGE>

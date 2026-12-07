@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MESSAGE>
+  <DEAL>
+    <LOAN>
+      <DOWN_PAYMENT>
+        <DownPaymentAmount>5000</DownPaymentAmount>
+      </DOWN_PAYMENT>
+      <CLOSING_COST>
+        <ClosingCostFundsType>GiftOfCash</ClosingCostFundsType>
+        <ClosingCostSourceType>Relative</ClosingCostSourceType>
+        <ClosingCostContributionAmount>1200</ClosingCostContributionAmount>
+      </CLOSING_COST>
+    </LOAN>
+    <PROJECT>
+      <ProjectClassificationIdentifier>2</ProjectClassificationIdentifier>
+    </PROJECT>
+    <INDIVIDUAL>
+      <ContactPointEmailValue>sam@example</ContactPointEmailValue>
+      <ContactPointTelephoneValue>5550100456</ContactPointTelephoneValue>
+      <ContactPointRoleType>Work</ContactPointRoleType>
+      <ContactPointPreferenceIndicator>true</ContactPointPreferenceIndicator>
+    </INDIVIDUAL>
+  </DEAL>
+</MESSAGE>
